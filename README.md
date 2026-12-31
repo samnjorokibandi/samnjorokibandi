@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Samuel Njoroge Kibandi
+# Hello, I'm Samuel Njoroge Kibandi
 
  Full Stack Developer | ☁️ Cloud & DevOps Enthusiast
 
