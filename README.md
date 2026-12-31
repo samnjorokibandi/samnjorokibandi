@@ -1,13 +1,13 @@
 # Hello, I'm Samuel Njoroge Kibandi
 
- Full Stack Developer | ☁️ Cloud & DevOps Enthusiast
+Software Engineer | AI Architect | Solution Architect
 
 I’m a passionate developer and emerging DevOps engineer focused on building secure, scalable, and impactful digital solutions.
-I enjoy merging cloud infrastructure, automation, and software engineering to solve real-world problems—especially in agriculture, AI, and emerging technologies.
+I enjoy merging cloud infrastructure, automation and software engineering to solve real-world problems—especially in agriculture, AI, and emerging technologies.
 
 Currently building:
   Smart Farm – an AI-powered Farm automation platform 🌱🤖
-  E-payment - Financial money tranfer and wallet platform              
+  E-payment - Financial money transfer and wallet platform              
 ---
 
 ## 🛠️ Tech Stack
